@@ -1,0 +1,5 @@
+1. Copy the photo into public/images/ (competitions, international, athletes, training, gym, transformations or coach).
+2. Open src/data/gallery.js and add one line inside GALLERY:
+   { src: "/images/athletes/file-name.jpg", cat: "Our Athletes", alt: "short description" },
+3. Bhupender Sharma's profile photo: set IMG.coach in the same file. Full-screen top image: set IMG.hero.
+Run locally: npm install, then npm run dev. Vercel: build command "npm run build", output folder "dist".
